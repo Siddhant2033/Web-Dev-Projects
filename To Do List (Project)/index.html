@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List with Sound</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="MainContainer">
+        <h1>✅ My To-Do List</h1>
+        <p class="DoneWithTask">Mark tasks as done and hear a satisfying sound! 🔊</p>
+
+        <div class="incontainer">
+            <input 
+                type="text" 
+                id="taskInput" 
+                placeholder="What do you need to do?"
+                maxlength="100"
+            >
+            <button id="addBtn">Add ➕</button>
+        </div>
+
+        <ul id="tdoLst"></ul>
+
+        <div id="noTaskYet" class="emptyTask">
+            <div class="icon">📝</div>
+            <p>No tasks yet. Add one above!</p>
+        </div>
+
+        <div class="overviewInstruction">
+            <span id="overview">0 tasks • 0 completed</span>
+        </div>
+    </div>
+
+
+</body>
+</html>
